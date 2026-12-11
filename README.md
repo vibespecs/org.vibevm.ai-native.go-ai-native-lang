@@ -13,6 +13,13 @@ comes from its dependency `flow:org.vibevm.ai-native/core-ai-native`
 (^0.8 — the first edition carrying the Go fact/config/rule support in
 the neutral engine). @status:impl/done
 
+## Discovering the verification command
+
+The [Verify descriptor](verify-capability.toml) describes a Go package test and its
+`//spec:` marker. To select it, follow `rules/lead-bounded.md#verify-binding` in
+`flow:org.vibevm.sdd/bounded`. Selection reports the command; it does not
+run tests or measure trace coverage.
+
 ## What ships {#what-ships}
 
 - @fact:SHIPS-FOUR-BINARIES **Four binaries** (this package's own Cargo workspace, `crates/`;
